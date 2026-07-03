@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/2-2 Data in Scenes/1 static pattern/static 1.unity
+    guid: 4415ac925391fc6478a12c5ec1832231
+  - enabled: 1
+    path: Assets/2-2 Data in Scenes/1 static pattern/static 2.unity
+    guid: c186ce1771cacff468a186e50114dc6d
+  - enabled: 1
+    path: Assets/2-2 Data in Scenes/2 DontDestroyOnLoad pattern/DDOL 1.unity
+    guid: 2e6e07ff1982f714ab9d790cb9f12c97
+  - enabled: 1
+    path: Assets/2-2 Data in Scenes/2 DontDestroyOnLoad pattern/DDOL 2.unity
+    guid: e1aacfdf8b398374e9744a1469275cc7
+  - enabled: 1
+    path: Assets/2-2 Data in Scenes/3 PlayerPrefs pattern/PlayerPrefs 1.unity
+    guid: adf829497b52176408fbfc5f91bd8f9e
+  - enabled: 1
+    path: Assets/2-2 Data in Scenes/3 PlayerPrefs pattern/PlayerPrefs 2.unity
+    guid: 7ce59079ac4cc4e499e5defa8d60ca6a
+  - enabled: 1
+    path: Assets/3-1 Singleton Pattern/FieldLeft.unity
+    guid: c12bdb4981b6b9a4b9f45f6e22fcd847
+  - enabled: 1
+    path: Assets/3-1 Singleton Pattern/FieldRight.unity
+    guid: b21520313b5e6604fa03167792e41709
+  - enabled: 1
+    path: Assets/3-5 Misc/3 UnityEvent/StartShootingGame.unity
+    guid: 142ef328530d9684bb41559f49bcf5a6
+  - enabled: 1
+    path: Assets/3-5 Misc/3 UnityEvent/ShootingGame.unity
+    guid: 5944a5420edb31340ae1a4d71709f8a6
+  - enabled: 1
+    path: Assets/My Game/MyGamemain.unity
+    guid: 0e7e3ecaea9ae7f4596c575118e9c33c
+  - enabled: 1
+    path: Assets/My Game/MyGame1.unity
+    guid: c2668f22ad206d448b47b2edc50dc9ae
+  - enabled: 1
+    path: Assets/My Game/MyGame2.unity
+    guid: 02dd5f4c320f4674a9e3e160af49944e
+  - enabled: 1
+    path: Assets/My Game/MyGame3.unity
+    guid: dae6b8ca6a6ba584abb2beb77033b9d2
+  - enabled: 1
+    path: Assets/My Game/MyGameEnd.unity
+    guid: 1b18f6b6e275cbf43af99b4fe780ae3e
+  - enabled: 1
+    path: "Assets/\u8AB2\u984C\u5236\u4F5C1\u5E74/\u8AB2\u984C.unity"
+    guid: 464d56da94b19df439f1ff7aad91bd7c
+  - enabled: 1
+    path: "Assets/\u8AB2\u984C\u5236\u4F5C1\u5E74/\u8AB2\u984Cstart.unity"
+    guid: 7b02ecbc661e8f74d9a6140350ce31d2
+  - enabled: 1
+    path: "Assets/\u8AB2\u984C\u5236\u4F5C1\u5E74/\u8AB2\u984Cend.unity"
+    guid: b0cfec710ed009746b9a1859062e1063
+  m_configObjects: {}

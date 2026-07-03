@@ -1,0 +1,1474 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Documents\\Unity Project\\My project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\student\\documents\\unity project\\my project\\assets\\3-5 misc\\3 unityevent\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\3-5 misc\\3 unityevent\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\student\\documents\\unity project\\my project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\gameend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\gameend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossdie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossdie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\hpbarui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\hpbarui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\playerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\playerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\deatheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\deatheffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\mygamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\mygamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\lordscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\lordscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\playermove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\playermove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\exitbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\exitbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\idamageable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\idamageable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\thirdpersoncamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\thirdpersoncamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\attackcollider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\attackcollider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossattackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\bossattackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameManeger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameManeger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\3-1 singleton pattern\\scripts\\singletonsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\3-1 singleton pattern\\scripts\\singletonsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\PlayerAnim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PlayerAnim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\cave platformer tileset\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\cave platformer tileset\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\gamecrear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\gamecrear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\apple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\apple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\scenechange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\scenechange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\singletonmonobehaviourmy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\singletonmonobehaviourmy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\restartgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\restartgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\charactermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\charactermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\enemyai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\enemyai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\spawnpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\spawnpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\my game\\playercontrollermy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\my game\\playercontrollermy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SpawnPoint1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\My Game\\SpawnPoint1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\My Game\\a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-1 Singleton Pattern\\Scripts\\SingletonMonoBehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:Assets\\3-1 Singleton Pattern\\Scripts\\SingletonMonoBehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\3-1 singleton pattern\\scripts\\sceneswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\3-1 singleton pattern\\scripts\\sceneswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-6 lambda expressions\\spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-6 lambda expressions\\spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-3 unityevent\\2 unityevent\\elevator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-3 unityevent\\2 unityevent\\elevator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-3 unityevent\\2 unityevent\\switch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-3 unityevent\\2 unityevent\\switch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-3 unityevent\\2 unityevent\\launcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-3 unityevent\\2 unityevent\\launcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-3 unityevent\\2 unityevent\\playerballcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-3 unityevent\\2 unityevent\\playerballcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\3-5 misc\\3 unityevent\\scripts\\change.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\3-5 misc\\3 unityevent\\scripts\\change.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\3-5 misc\\3 unityevent\\scripts\\gunenemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\3-5 misc\\3 unityevent\\scripts\\gunenemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-7 labmda expressions example\\scorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-7 labmda expressions example\\scorecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-7 labmda expressions example\\bugcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-7 labmda expressions example\\bugcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\scenes\\dotweentest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\dotweentest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\4-canonshooting\\starcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\4-canonshooting\\starcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\4-canonshooting\\canoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\4-canonshooting\\canoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\4-canonshooting\\crasheffectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\4-canonshooting\\crasheffectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\4-canonshooting\\crosshaircontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\4-canonshooting\\crosshaircontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\4-canonshooting\\shellcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\4-canonshooting\\shellcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\4-canonshooting\\rockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\4-canonshooting\\rockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\4-canonshooting\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\4-canonshooting\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 data in scenes\\3 playerprefs pattern\\playerprefspatternload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 data in scenes\\3 playerprefs pattern\\playerprefspatternload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 data in scenes\\4 json\\classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 data in scenes\\4 json\\classes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 data in scenes\\3 playerprefs pattern\\playerprefspatternsave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 data in scenes\\3 playerprefs pattern\\playerprefspatternsave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 data in scenes\\1 static pattern\\birdpositionsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 data in scenes\\1 static pattern\\birdpositionsaver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 data in scenes\\1 static pattern\\birdpositionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 data in scenes\\1 static pattern\\birdpositionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 data in scenes\\1 static pattern\\staticpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 data in scenes\\1 static pattern\\staticpattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 data in scenes\\1 static pattern\\birdpositionloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 data in scenes\\1 static pattern\\birdpositionloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-1 asynchronous\\fade\\fadebycoroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-1 asynchronous\\fade\\fadebycoroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-1 asynchronous\\fade\\fadebytimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-1 asynchronous\\fade\\fadebytimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-1 asynchronous\\stopwatch\\wait.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-1 asynchronous\\stopwatch\\wait.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-1 asynchronous\\stopwatch\\stopwatchbycoroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-1 asynchronous\\stopwatch\\stopwatchbycoroutine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-1 asynchronous\\stopwatch\\stopwatchbytimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-1 asynchronous\\stopwatch\\stopwatchbytimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\2 event\\scripts\\turneventsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\2 event\\scripts\\turneventsubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-6 lambda expressions\\crosshair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-6 lambda expressions\\crosshair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\2 event\\scripts\\turnbasedenemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\2 event\\scripts\\turnbasedenemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\2 event\\scripts\\turnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\2 event\\scripts\\turnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\2 event\\scripts\\turnbasedplayercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\2 event\\scripts\\turnbasedplayercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\1 delegate\\scripts\\ballgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\1 delegate\\scripts\\ballgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\1 delegate\\scripts\\ballcontroller3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\1 delegate\\scripts\\ballcontroller3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\newbehaviourscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\newbehaviourscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\1 delegate\\scripts\\pauseganerater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\1 delegate\\scripts\\pauseganerater.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\coincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\coincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-5 delegate and event\\1 delegate\\scripts\\pausemanager3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-5 delegate and event\\1 delegate\\scripts\\pausemanager3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\myspeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\myspeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\mycoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\mycoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\platformerplayercontroller2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\platformerplayercontroller2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\myitem2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\myitem2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\myitembase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\myitembase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\itembase2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\itembase2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\addscoreitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\addscoreitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\myrecover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\myrecover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\myitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\myitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\recoverlifeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\recoverlifeitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\student\\Documents\\Unity Project\\My project\\assets\\2-2 inheritance and polymorphism\\scripts\\gamemanagersecondtermfifthweek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\2-2 inheritance and polymorphism\\scripts\\gamemanagersecondtermfifthweek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\My items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\2-2 inheritance and polymorphism\\Scripts\\My items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SwitchGameScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\My Game\\SwitchGameScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\SingletonMonoBehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SingletonMonoBehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\CharacterManeger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\My Game\\CharacterManeger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Documents\\Unity Project\\My project\\Library\\PackageCache\\com.unity.cinemachine@2.10.5\\Runtime\\Impulse\\CinemachineImpulseSource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.cinemachine@2.10.5\\Runtime\\Impulse\\CinemachineImpulseSource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BossMove.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossMove.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossMove.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossMove.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossMove.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAMwFUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T01:10:57.841Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAWwCgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T00:46:53.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameEnd.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameEnd.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameEnd.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameEnd.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameEnd.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T01:32:43.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HPBarUI.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\HPBarUI.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\HPBarUI.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\HPBarUI.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\HPBarUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T01:03:49.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeathEffect.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\DeathEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\DeathEffect.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\DeathEffect.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\DeathEffect.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T00:50:15.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerState.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerState.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerState.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerState.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerState.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T01:02:42.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BossState.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossState.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossState.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossState.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossState.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T01:21:26.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BossDie.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossDie.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossDie.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossDie.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossDie.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T01:28:19.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyGameManager.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\MyGameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\MyGameManager.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\MyGameManager.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\MyGameManager.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAYwFsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T04:46:09.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Lordscene.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\Lordscene.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\Lordscene.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\Lordscene.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\Lordscene.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAA6wAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T00:56:30.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlayerMove.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerMove.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerMove.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerMove.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\PlayerMove.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwDgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T03:38:37.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExitButton.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ExitButton.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ExitButton.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ExitButton.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ExitButton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T02:32:15.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDamageable.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\IDamageable.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\IDamageable.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\IDamageable.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\IDamageable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T00:50:46.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ThirdPersonCamera.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ThirdPersonCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ThirdPersonCamera.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ThirdPersonCamera.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\ThirdPersonCamera.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T03:37:54.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AttackCollider.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\AttackCollider.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\AttackCollider.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\AttackCollider.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\AttackCollider.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T00:47:51.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BossAttackController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossAttackController.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossAttackController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossAttackController.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\BossAttackController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAUwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T01:42:32.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GameManeger.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameManeger.cs",
+              "RelativeDocumentMoniker": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameManeger.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameManeger.cs",
+              "RelativeToolTip": "Assets\\\u8AB2\u984C\u5236\u4F5C1\u5E74\\GameManeger.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T02:49:57.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SingletonSystem.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-1 Singleton Pattern\\Scripts\\SingletonSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\3-1 Singleton Pattern\\Scripts\\SingletonSystem.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-1 Singleton Pattern\\Scripts\\SingletonSystem.cs",
+              "RelativeToolTip": "Assets\\3-1 Singleton Pattern\\Scripts\\SingletonSystem.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T01:29:26.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@1.0.0\\Runtime\\UI\\Core\\Image.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAMwP8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T00:52:28.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PlayerAnim.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\PlayerAnim.cs",
+              "RelativeDocumentMoniker": "Assets\\PlayerAnim.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\PlayerAnim.cs",
+              "RelativeToolTip": "Assets\\PlayerAnim.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T01:13:02.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\Cave Platformer Tileset\\readme.txt",
+              "RelativeDocumentMoniker": "Assets\\Cave Platformer Tileset\\readme.txt",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\Cave Platformer Tileset\\readme.txt",
+              "RelativeToolTip": "Assets\\Cave Platformer Tileset\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-05T00:45:14.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Apple.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\Apple.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\Apple.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\Apple.cs",
+              "RelativeToolTip": "Assets\\My Game\\Apple.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvw0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T01:02:57.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GameCrear.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\GameCrear.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\GameCrear.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\GameCrear.cs",
+              "RelativeToolTip": "Assets\\My Game\\GameCrear.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T00:45:12.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SceneChange.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SceneChange.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\SceneChange.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SceneChange.cs",
+              "RelativeToolTip": "Assets\\My Game\\SceneChange.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvwoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T00:55:36.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EnemyAI.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\EnemyAI.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\EnemyAI.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\EnemyAI.cs",
+              "RelativeToolTip": "Assets\\My Game\\EnemyAI.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAUwC0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:04:32.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SingletonMonoBehaviourMy.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SingletonMonoBehaviourMy.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\SingletonMonoBehaviourMy.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SingletonMonoBehaviourMy.cs",
+              "RelativeToolTip": "Assets\\My Game\\SingletonMonoBehaviourMy.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T02:19:22.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CharacterManager.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\CharacterManager.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\CharacterManager.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\CharacterManager.cs",
+              "RelativeToolTip": "Assets\\My Game\\CharacterManager.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAowGgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:24:33.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SpawnPoint.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SpawnPoint.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\SpawnPoint.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SpawnPoint.cs",
+              "RelativeToolTip": "Assets\\My Game\\SpawnPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:46:23.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RestartGame.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\RestartGame.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\RestartGame.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\RestartGame.cs",
+              "RelativeToolTip": "Assets\\My Game\\RestartGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T03:22:28.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PlayerControllerMy.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\PlayerControllerMy.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\PlayerControllerMy.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\PlayerControllerMy.cs",
+              "RelativeToolTip": "Assets\\My Game\\PlayerControllerMy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:00:06.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "a.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\a.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\a.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\a.cs",
+              "RelativeToolTip": "Assets\\My Game\\a.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:39:41.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SpawnPoint1.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SpawnPoint1.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\SpawnPoint1.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SpawnPoint1.cs",
+              "RelativeToolTip": "Assets\\My Game\\SpawnPoint1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:47:23.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SingletonMonoBehaviour.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-1 Singleton Pattern\\Scripts\\SingletonMonoBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\3-1 Singleton Pattern\\Scripts\\SingletonMonoBehaviour.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-1 Singleton Pattern\\Scripts\\SingletonMonoBehaviour.cs",
+              "RelativeToolTip": "Assets\\3-1 Singleton Pattern\\Scripts\\SingletonMonoBehaviour.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAywB0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T01:40:09.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "SingletonMonoBehaviour.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\SingletonMonoBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\SingletonMonoBehaviour.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\SingletonMonoBehaviour.cs",
+              "RelativeToolTip": "Assets\\SingletonMonoBehaviour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T00:59:40.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "CharacterManeger.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\CharacterManeger.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\CharacterManeger.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\CharacterManeger.cs",
+              "RelativeToolTip": "Assets\\My Game\\CharacterManeger.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T00:52:05.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "CinemachineImpulseSource.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Library\\PackageCache\\com.unity.cinemachine@2.10.5\\Runtime\\Impulse\\CinemachineImpulseSource.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.cinemachine@2.10.5\\Runtime\\Impulse\\CinemachineImpulseSource.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Library\\PackageCache\\com.unity.cinemachine@2.10.5\\Runtime\\Impulse\\CinemachineImpulseSource.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.cinemachine@2.10.5\\Runtime\\Impulse\\CinemachineImpulseSource.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAABVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T03:20:32.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "My items.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\My items.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\My items.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\My items.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\My items.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:02:18.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SpaceShip.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-6 Lambda Expressions\\SpaceShip.cs",
+              "RelativeDocumentMoniker": "Assets\\2-6 Lambda Expressions\\SpaceShip.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-6 Lambda Expressions\\SpaceShip.cs",
+              "RelativeToolTip": "Assets\\2-6 Lambda Expressions\\SpaceShip.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T01:51:25.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Switch.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\Switch.cs",
+              "RelativeDocumentMoniker": "Assets\\2-3 UnityEvent\\2 UnityEvent\\Switch.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\Switch.cs",
+              "RelativeToolTip": "Assets\\2-3 UnityEvent\\2 UnityEvent\\Switch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T01:28:59.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SceneSwitcher.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-1 Singleton Pattern\\Scripts\\SceneSwitcher.cs",
+              "RelativeDocumentMoniker": "Assets\\3-1 Singleton Pattern\\Scripts\\SceneSwitcher.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-1 Singleton Pattern\\Scripts\\SceneSwitcher.cs",
+              "RelativeToolTip": "Assets\\3-1 Singleton Pattern\\Scripts\\SceneSwitcher.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T05:42:40.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PlayerBallController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\PlayerBallController.cs",
+              "RelativeDocumentMoniker": "Assets\\2-3 UnityEvent\\2 UnityEvent\\PlayerBallController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\PlayerBallController.cs",
+              "RelativeToolTip": "Assets\\2-3 UnityEvent\\2 UnityEvent\\PlayerBallController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T01:00:50.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Launcher.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\Launcher.cs",
+              "RelativeDocumentMoniker": "Assets\\2-3 UnityEvent\\2 UnityEvent\\Launcher.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\Launcher.cs*",
+              "RelativeToolTip": "Assets\\2-3 UnityEvent\\2 UnityEvent\\Launcher.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T01:01:00.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Elevator.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\Elevator.cs",
+              "RelativeDocumentMoniker": "Assets\\2-3 UnityEvent\\2 UnityEvent\\Elevator.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-3 UnityEvent\\2 UnityEvent\\Elevator.cs",
+              "RelativeToolTip": "Assets\\2-3 UnityEvent\\2 UnityEvent\\Elevator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswBQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T01:39:35.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "SwitchGameScene.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SwitchGameScene.cs",
+              "RelativeDocumentMoniker": "Assets\\My Game\\SwitchGameScene.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\My Game\\SwitchGameScene.cs",
+              "RelativeToolTip": "Assets\\My Game\\SwitchGameScene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T05:12:14.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Change.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\Change.cs",
+              "RelativeDocumentMoniker": "Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\Change.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\Change.cs",
+              "RelativeToolTip": "Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\Change.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T05:37:33.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "GunEnemyController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GunEnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GunEnemyController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GunEnemyController.cs",
+              "RelativeToolTip": "Assets\\3-5 Misc\\3 UnityEvent\\Scripts\\GunEnemyController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAA0wG8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T03:05:26.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Score.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\Score.cs",
+              "RelativeDocumentMoniker": "Assets\\Score.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\Score.cs",
+              "RelativeToolTip": "Assets\\Score.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvxYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T01:20:21.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ScoreController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-7 Labmda Expressions Example\\ScoreController.cs",
+              "RelativeDocumentMoniker": "Assets\\2-7 Labmda Expressions Example\\ScoreController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-7 Labmda Expressions Example\\ScoreController.cs",
+              "RelativeToolTip": "Assets\\2-7 Labmda Expressions Example\\ScoreController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAABFwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T01:06:12.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BugController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-7 Labmda Expressions Example\\BugController.cs",
+              "RelativeDocumentMoniker": "Assets\\2-7 Labmda Expressions Example\\BugController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-7 Labmda Expressions Example\\BugController.cs",
+              "RelativeToolTip": "Assets\\2-7 Labmda Expressions Example\\BugController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T01:00:54.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DoTweenTest.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\Scenes\\DoTweenTest.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\DoTweenTest.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\Scenes\\DoTweenTest.cs",
+              "RelativeToolTip": "Assets\\Scenes\\DoTweenTest.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T00:54:36.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ShellController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\ShellController.cs",
+              "RelativeDocumentMoniker": "Assets\\4-CanonShooting\\ShellController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\ShellController.cs",
+              "RelativeToolTip": "Assets\\4-CanonShooting\\ShellController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwCIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T03:22:10.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CanonController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\CanonController.cs",
+              "RelativeDocumentMoniker": "Assets\\4-CanonShooting\\CanonController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\CanonController.cs",
+              "RelativeToolTip": "Assets\\4-CanonShooting\\CanonController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwCMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T03:10:56.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CrosshairController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\CrosshairController.cs",
+              "RelativeDocumentMoniker": "Assets\\4-CanonShooting\\CrosshairController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\CrosshairController.cs",
+              "RelativeToolTip": "Assets\\4-CanonShooting\\CrosshairController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T03:11:44.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CrashEffectController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\CrashEffectController.cs",
+              "RelativeDocumentMoniker": "Assets\\4-CanonShooting\\CrashEffectController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\CrashEffectController.cs",
+              "RelativeToolTip": "Assets\\4-CanonShooting\\CrashEffectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T03:33:39.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "StarController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\StarController.cs",
+              "RelativeDocumentMoniker": "Assets\\4-CanonShooting\\StarController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\StarController.cs",
+              "RelativeToolTip": "Assets\\4-CanonShooting\\StarController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwBoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T05:00:00.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "RockController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\RockController.cs",
+              "RelativeDocumentMoniker": "Assets\\4-CanonShooting\\RockController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\RockController.cs",
+              "RelativeToolTip": "Assets\\4-CanonShooting\\RockController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwBoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T03:33:57.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Generator.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\Generator.cs",
+              "RelativeDocumentMoniker": "Assets\\4-CanonShooting\\Generator.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\4-CanonShooting\\Generator.cs",
+              "RelativeToolTip": "Assets\\4-CanonShooting\\Generator.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T03:33:30.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "PlayerPrefsPatternLoad.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternLoad.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternLoad.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternLoad.cs",
+              "RelativeToolTip": "Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternLoad.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T02:21:02.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PlayerPrefsPatternSave.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternSave.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternSave.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternSave.cs",
+              "RelativeToolTip": "Assets\\2-2 Data in Scenes\\3 PlayerPrefs pattern\\PlayerPrefsPatternSave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T02:20:59.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Classes.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\4 JSON\\Classes.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 Data in Scenes\\4 JSON\\Classes.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\4 JSON\\Classes.cs",
+              "RelativeToolTip": "Assets\\2-2 Data in Scenes\\4 JSON\\Classes.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T02:46:41.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "BirdPositionsaver.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionsaver.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionsaver.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionsaver.cs",
+              "RelativeToolTip": "Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionsaver.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:02:33.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "BirdPositionstore.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionstore.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionstore.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionstore.cs",
+              "RelativeToolTip": "Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionstore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:00:38.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "StaticPattern.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\StaticPattern.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 Data in Scenes\\1 static pattern\\StaticPattern.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\StaticPattern.cs",
+              "RelativeToolTip": "Assets\\2-2 Data in Scenes\\1 static pattern\\StaticPattern.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T00:43:16.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BirdPositionLoader.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionLoader.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionLoader.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionLoader.cs",
+              "RelativeToolTip": "Assets\\2-2 Data in Scenes\\1 static pattern\\BirdPositionLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:07:34.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "FadeByTimer.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\Fade\\FadeByTimer.cs",
+              "RelativeDocumentMoniker": "Assets\\2-1 Asynchronous\\Fade\\FadeByTimer.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\Fade\\FadeByTimer.cs",
+              "RelativeToolTip": "Assets\\2-1 Asynchronous\\Fade\\FadeByTimer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwBsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:14:32.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "FadeByCoroutine.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\Fade\\FadeByCoroutine.cs",
+              "RelativeDocumentMoniker": "Assets\\2-1 Asynchronous\\Fade\\FadeByCoroutine.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\Fade\\FadeByCoroutine.cs",
+              "RelativeToolTip": "Assets\\2-1 Asynchronous\\Fade\\FadeByCoroutine.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwCIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:12:47.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Wait.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\StopWatch\\Wait.cs",
+              "RelativeDocumentMoniker": "Assets\\2-1 Asynchronous\\StopWatch\\Wait.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\StopWatch\\Wait.cs",
+              "RelativeToolTip": "Assets\\2-1 Asynchronous\\StopWatch\\Wait.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T03:01:34.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "StopWatchByCoroutine.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByCoroutine.cs",
+              "RelativeDocumentMoniker": "Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByCoroutine.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByCoroutine.cs",
+              "RelativeToolTip": "Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByCoroutine.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwDwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T02:34:08.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "StopWatchByTimer.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByTimer.cs",
+              "RelativeDocumentMoniker": "Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByTimer.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByTimer.cs",
+              "RelativeToolTip": "Assets\\2-1 Asynchronous\\StopWatch\\StopWatchByTimer.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwCgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T02:27:52.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Crosshair.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-6 Lambda Expressions\\Crosshair.cs",
+              "RelativeDocumentMoniker": "Assets\\2-6 Lambda Expressions\\Crosshair.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-6 Lambda Expressions\\Crosshair.cs",
+              "RelativeToolTip": "Assets\\2-6 Lambda Expressions\\Crosshair.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T01:51:32.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "TurnEventSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnEventSubscriber.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnEventSubscriber.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnEventSubscriber.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnEventSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T03:07:58.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "TurnBasedEnemyController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedEnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedEnemyController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedEnemyController.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedEnemyController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwBMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T03:06:26.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "TurnBasedPlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedPlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedPlayerController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedPlayerController.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnBasedPlayerController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T03:04:49.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "TurnManager.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnManager.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnManager.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\2 Event\\Scripts\\TurnManager.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwCQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T03:00:29.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "BallController3D.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallController3D.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallController3D.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallController3D.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallController3D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T01:52:18.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "pauseGanerater.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\pauseGanerater.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\pauseGanerater.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\pauseGanerater.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\pauseGanerater.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T01:49:29.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "BallGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallGenerator.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallGenerator.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\BallGenerator.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T01:40:16.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "NewBehaviourScript.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\NewBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\NewBehaviourScript.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\NewBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\NewBehaviourScript.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T00:59:42.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "MySpeed.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MySpeed.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MySpeed.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MySpeed.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MySpeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABFwAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T04:50:08.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "CoinController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\CoinController.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\CoinController.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\CoinController.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\CoinController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:01:08.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "PauseManager3D.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\PauseManager3D.cs",
+              "RelativeDocumentMoniker": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\PauseManager3D.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\PauseManager3D.cs",
+              "RelativeToolTip": "Assets\\2-5 Delegate And Event\\1 Delegate\\Scripts\\PauseManager3D.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T01:07:28.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "PlatformerPlayerController2D.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\PlatformerPlayerController2D.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\PlatformerPlayerController2D.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\PlatformerPlayerController2D.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\PlatformerPlayerController2D.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAQwFgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:45:29.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Mycoin.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\Mycoin.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\Mycoin.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\Mycoin.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\Mycoin.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvw0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:29:12.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "MyItemBase.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItemBase.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItemBase.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItemBase.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItemBase.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:25:27.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "AddscoreItem.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\AddscoreItem.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\AddscoreItem.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\AddscoreItem.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\AddscoreItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:36:44.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ItemBase2D.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\ItemBase2D.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\ItemBase2D.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\ItemBase2D.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\ItemBase2D.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T00:51:39.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "MyItem2.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItem2.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItem2.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItem2.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MyItem2.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:22:09.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "MyRecover.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MyRecover.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MyRecover.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\MyRecover.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\MyRecover.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:36:49.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Myitems.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\Myitems.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\Myitems.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\Myitems.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\Myitems.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:03:26.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "RecoverLifeItem.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\RecoverLifeItem.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\RecoverLifeItem.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\RecoverLifeItem.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\RecoverLifeItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:39:53.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "GameManagerSecondTermFifthWeek.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\GameManagerSecondTermFifthWeek.cs",
+              "RelativeDocumentMoniker": "Assets\\2-2 inheritance and polymorphism\\Scripts\\GameManagerSecondTermFifthWeek.cs",
+              "ToolTip": "C:\\Users\\student\\Documents\\Unity Project\\My project\\Assets\\2-2 inheritance and polymorphism\\Scripts\\GameManagerSecondTermFifthWeek.cs",
+              "RelativeToolTip": "Assets\\2-2 inheritance and polymorphism\\Scripts\\GameManagerSecondTermFifthWeek.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvxsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T01:08:28.823Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
